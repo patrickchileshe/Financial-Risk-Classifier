@@ -22,7 +22,7 @@ Model	ROC-AUC	Default recall	Default precision
 Logistic Regression	x.xx	x%	x%
 Random Forest	x.xx	x%	x%
 
-Top drivers of default risk: list the top 3 from the feature importance chart.
+Top drivers of default risk:  num__loan_percent_income at 0.225, num__person_income 0.159 and num__loan_int_rate at 0.128
 
 Tech stack
 Language: Python 3.9+
@@ -31,8 +31,7 @@ Getting started
 bash
 pip install -r requirements.txt
 python risk_classifier.py
-Download the Credit Risk Dataset from Kaggle and place credit_risk_dataset.csv in the same folder (or edit DATA_PATH in the script).
-If the file is missing, the script runs on generated demo data and prints a warning. Demo results are not meaningful.
+Download the Credit Risk Dataset from Kaggle and place credit_risk_dataset.csvor import into your notebook
 
 Charts are saved as roc_curves.png, confusion_matrix.png and feature_importance.png.
 
