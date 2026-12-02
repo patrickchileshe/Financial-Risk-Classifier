@@ -1,11 +1,11 @@
 # Financial-Risk-Classifier
 A machine learning project that predicts whether a loan applicant is likely to default, comparing two models and explaining which factors drive risk.
 
-#Problem
+Problem
 
 Lenders need to identify risky applicants while still approving good ones. Defaults are rare, so accuracy alone is misleading. This project focuses on recall (defaults caught) and ROC-AUC (ranking quality).
 
-#Approach
+Approach
 Load and explore the data (missing values, class balance)
 Clean errors (impossible ages, duplicates)
 Split into 80% training / 20% testing, keeping the default rate equal in both
@@ -14,7 +14,7 @@ Train and compare Logistic Regression and Random Forest with class weighting for
 Evaluate with ROC-AUC, precision, recall and a confusion matrix
 Explain results with feature importance
 
-#Results
+Results
 
 Replace with your real results after running on the Kaggle data.
 
@@ -24,7 +24,7 @@ Random Forest	x.xx	x%	x%
 
 Top drivers of default risk: list the top 3 from the feature importance chart.
 
-#Tech stack
+Tech stack
 Language: Python 3.9+
 Libraries: scikit-learn, pandas, NumPy, Matplotlib
 Getting started
@@ -36,7 +36,7 @@ If the file is missing, the script runs on generated demo data and prints a warn
 
 Charts are saved as roc_curves.png, confusion_matrix.png and feature_importance.png.
 
-#Limitations
+Limitations
 Historical data may contain bias; a real lender would need fairness checks
 Probability thresholds should be tuned to the cost of a missed default versus a wrongly rejected applicant
 No hyperparameter tuning or cross-validation yet
@@ -46,5 +46,5 @@ Gradient boosting (e.g. XGBoost)
 SHAP values for per-applicant explanations
 Deploy as a Streamlit app
 
-#Author
+Author
 Patrick Chileshe
