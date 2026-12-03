@@ -8,7 +8,7 @@ A machine learning project that predicts whether a loan applicant is likely to *
 Lenders need to identify risky applicants while still approving good ones. Defaults are the minority outcome (about 22% of loans here), so accuracy alone is misleading. This project focuses on **recall** (share of real defaults caught), **precision** (share of flagged applicants who really default) and **ROC-AUC** (how well the model ranks risky applicants above safe ones).
 
 ## Data
-[Credit Risk Dataset]on Kaggle: 32,581 loan records with applicant age, income, home ownership, employment length, loan purpose, loan grade, loan amount, interest rate and a default flag (`loan_status`).
+on Kaggle search for credit dataset: 32,581 loan records with applicant age, income, home ownership, employment length, loan purpose, loan grade, loan amount, interest rate and a default flag (`loan_status`).
 
 - Missing values: `loan_int_rate` (3,116 rows) and `person_emp_length` (895 rows), filled with the median
 - Cleaned by removing duplicates and impossible ages, leaving roughly 32,400 rows
@@ -17,7 +17,7 @@ Lenders need to identify risky applicants while still approving good ones. Defau
 ## Approach
 1. Explore the data (missing values, class balance)
 2. Clean errors (impossible ages, duplicates)
-3. Split into 80% training / 20% testing, keeping the default rate equal in both
+3. Split into 80% training / 20% testing, keeping the default rate equal in both easiest
 4. Preprocess inside a scikit-learn Pipeline (median imputation, scaling, one-hot encoding) to avoid data leakage
 5. Train and compare **Logistic Regression** and **Random Forest**, with class weighting to handle imbalance
 6. Evaluate with ROC-AUC, precision, recall and a confusion matrix
