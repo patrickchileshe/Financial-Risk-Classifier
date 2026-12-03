@@ -8,7 +8,7 @@ A machine learning project that predicts whether a loan applicant is likely to *
 Lenders need to identify risky applicants while still approving good ones. Defaults are the minority outcome (about 22% of loans here), so accuracy alone is misleading. This project focuses on **recall** (share of real defaults caught), **precision** (share of flagged applicants who really default) and **ROC-AUC** (how well the model ranks risky applicants above safe ones).
 
 ## Data
-[Credit Risk Dataset](https://www.kaggle.com/) on Kaggle: 32,581 loan records with applicant age, income, home ownership, employment length, loan purpose, loan grade, loan amount, interest rate and a default flag (`loan_status`).
+[Credit Risk Dataset]on Kaggle: 32,581 loan records with applicant age, income, home ownership, employment length, loan purpose, loan grade, loan amount, interest rate and a default flag (`loan_status`).
 
 - Missing values: `loan_int_rate` (3,116 rows) and `person_emp_length` (895 rows), filled with the median
 - Cleaned by removing duplicates and impossible ages, leaving roughly 32,400 rows
@@ -45,12 +45,6 @@ Top features by Random Forest importance:
 
 In short, **how large the loan is relative to income** is the strongest signal, followed by income itself and the interest rate. Feature importance shows which inputs the model relies on, not the direction of the effect or causation.
 
-### Charts
-Save the charts from your Kaggle output into a `charts` folder:
-
-![ROC curves](charts/roc_curves.png)
-![Confusion matrix](charts/confusion_matrix.png)
-![Feature importance](charts/feature_importance.png)
 
 ## Tech stack
 - **Language:** Python 3.9+
@@ -62,7 +56,6 @@ pip install -r requirements.txt
 python risk_classifier.py
 ```
 1. Download the Credit Risk Dataset from Kaggle and place `credit_risk_dataset.csv` in the same folder (or edit `DATA_PATH` in the script). On Kaggle, add it through **Add Input > Datasets**.
-2. If the file is missing, the script runs on generated demo data and prints a warning. Demo results are not meaningful.
 
 ## Limitations
 - **Possible leakage:** loan grade and interest rate are usually set by the lender after assessing risk, so they may not be available when making an original decision. Re-running without them would show how much the model depends on them.
@@ -79,4 +72,4 @@ python risk_classifier.py
 - Deploy as a Streamlit app
 
 ## Author
-Patrick Chileshe | [LinkedIn](#) | [GitHub](#)
+Patrick Chileshe 
